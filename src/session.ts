@@ -29,8 +29,8 @@ export async function getAuthenticatedClient(): Promise<Client> {
     // Fall back to fresh login if no valid cached session exists.
   }
 
-  const service = process.env.ATPROTO_SERVICE || 'https://eurosky.social'
-  const identifier = process.env.ATPROTO_IDENTIFIER
+  const service = (process.env.ATPROTO_SERVICE || 'https://eurosky.social').trim()
+  const identifier = process.env.ATPROTO_IDENTIFIER?.trim().replace(/^@/, '')
   const password = process.env.ATPROTO_PASSWORD
 
   if (!identifier || !password) {
