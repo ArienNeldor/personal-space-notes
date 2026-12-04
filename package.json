@@ -1,0 +1,30 @@
+{
+  "name": "personal-space-notes",
+  "version": "1.0.0",
+  "description": "Private notes CLI using AT Protocol Personal Spaces and Eurosky",
+  "type": "module",
+  "scripts": {
+    "lex:build": "lex build --lexicons ./lexicons --out ./src/lexicons --clear --index-file",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "notes": "tsx src/cli.ts"
+  },
+  "keywords": [
+    "atproto",
+    "spaces",
+    "eurosky",
+    "lexicon"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@atproto/lex": "^0.4.3",
+    "@atproto/lex-password-session": "^0.3.9",
+    "@atproto/lex-space": "^0.1.0",
+    "dotenv": "^17.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
